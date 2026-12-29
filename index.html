@@ -1,0 +1,1336 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>공식행사 · 아나운서 이세경</title>
+<meta name="description" content="공식행사 · 아나운서 이세경 — 13년 방송 경력, 기념식 · 포럼 · 컨퍼런스 · 시상식 · 개막식 · 축제까지 격식이 필요한 무대를 완성하는 아나운서 이세경의 공식행사 포트폴리오와 섭외 문의.">
+<meta name="theme-color" content="#0E1726">
+<style>
+/*
+  공식행사 · 아나운서 이세경 — 모던 하이콘트라스트 에디토리얼.
+  딥 네이비/차콜 + 오프화이트 + 샴페인 골드, Pretendard 한 가지 글씨.
+  대문은 2025 파라텍 송년의 밤 무대 사진(photo-songyear.jpg)을 딥 네이비 패널 옆에 세우고,
+  숫자 매거진형 01~07 번호와 얇은 실선, 넉넉한 여백으로 격식을 표현한다.
+*/
+:root {
+  color-scheme: light;
+  --ground: #F6F4EF;
+  --card: #FFFFFF;
+  --fill: #EDEAE2;
+  --ink: #101724;
+  --quiet: #4C5565;
+  --gold: #B4975A;
+  --gold-ink: #7A5F24;
+  --line: rgba(16, 23, 36, .14);
+  --line-strong: rgba(16, 23, 36, .34);
+  --line-soft: rgba(16, 23, 36, .08);
+  --navy: #0E1726;
+  --navy-deep: #0B1320;
+  --on-navy: #F4F1E8;
+  --on-navy-quiet: #B9C0CC;
+  --hero-gold: #D6BC86;
+  --banner-bg: #0E1726;
+  --key: #0E1726;
+  --on-key: #F6F4EF;
+  --toc-bg: rgba(246, 244, 239, .90);
+  --shadow: 0 18px 40px rgba(16, 23, 36, .08);
+  --frame: #E7E9EE;
+  --font: Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --ground: #0B1018;
+    --card: #121A27;
+    --fill: #1A2434;
+    --ink: #F1EEE5;
+    --quiet: #B4BAC6;
+    --gold: #C9AD74;
+    --gold-ink: #D8BF8E;
+    --line: rgba(240, 236, 226, .14);
+    --line-strong: rgba(240, 236, 226, .32);
+    --line-soft: rgba(240, 236, 226, .08);
+    --banner-bg: #131E31;
+    --key: #F1EEE5;
+    --on-key: #0B1018;
+    --toc-bg: rgba(11, 16, 24, .88);
+    --shadow: 0 18px 40px rgba(0, 0, 0, .35);
+    --frame: #1B2637;
+  }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--ground);
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: 16px;
+  line-height: 1.6;
+  letter-spacing: -.01em;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  -webkit-font-smoothing: antialiased;
+}
+
+img { display: block; max-width: 100%; }
+a { color: inherit; }
+a:focus-visible, button:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+
+.skip {
+  position: absolute;
+  left: -999px;
+  top: 12px;
+  z-index: 100;
+  padding: 10px 16px;
+  background: var(--key);
+  color: var(--on-key);
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.skip:focus { left: 12px; }
+
+.wrap {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ---------- 버튼 ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  padding: 0 26px;
+  border: 1px solid transparent;
+  border-radius: 2px;
+  font-family: var(--font);
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: -.02em;
+  line-height: 1;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color .16s ease, border-color .16s ease, color .16s ease, transform .1s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+.btn:active { transform: translateY(1px); }
+
+.btn-gold {
+  background: var(--hero-gold);
+  border-color: var(--hero-gold);
+  color: #101724;
+}
+.btn-outline-light {
+  background: transparent;
+  border-color: rgba(244, 241, 232, .42);
+  color: var(--on-navy);
+}
+
+@media (hover: hover) {
+  .btn-gold:hover { background: #E3CD9C; border-color: #E3CD9C; }
+  .btn-outline-light:hover { border-color: var(--on-navy); }
+}
+
+/* ---------- 히어로 ---------- */
+.hero {
+  background: var(--navy);
+  color: var(--on-navy);
+}
+
+.hero-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  max-width: 1040px;
+  margin: 0 auto;
+}
+
+.hero-copy {
+  padding: 42px 22px 30px;
+  min-width: 0;
+}
+
+.hero-kicker {
+  margin: 0 0 20px;
+  color: var(--hero-gold);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: .16em;
+}
+
+.hero-title {
+  margin: 0;
+  color: var(--on-navy);
+  font-size: clamp(40px, 7vw, 66px);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -.05em;
+}
+
+.hero-title-dot {
+  color: var(--hero-gold);
+  font-weight: 700;
+}
+
+.hero-lead {
+  margin: 22px 0 0;
+  color: var(--on-navy-quiet);
+  font-size: clamp(15px, 1.5vw, 17px);
+  font-weight: 500;
+  line-height: 1.62;
+  letter-spacing: -.01em;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 30px;
+}
+.hero-actions .btn { flex: 1 1 140px; max-width: 230px; }
+
+.hero-photo { margin: 0; min-width: 0; }
+.hero-photo img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: 62% 42%;
+}
+
+@media (min-width: 860px) {
+  .hero-inner {
+    grid-template-columns: minmax(0, 1.06fr) minmax(0, .94fr);
+    padding: 0 32px;
+  }
+  .hero-copy {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 74px 48px 74px 0;
+  }
+  .hero-photo { position: relative; min-height: 580px; }
+  .hero-photo img { position: absolute; inset: 0; width: 100%; height: 100%; aspect-ratio: auto; object-position: 62% 44%; }
+}
+
+/* ---------- 핵심 숫자 바 ---------- */
+.stats {
+  background: var(--navy-deep);
+  color: var(--on-navy);
+  border-top: 1px solid rgba(214, 188, 134, .26);
+}
+
+.stats-inner {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 0 8px;
+}
+
+.stat {
+  position: relative;
+  padding: 22px 4px 24px;
+  text-align: center;
+  min-width: 0;
+}
+.stat + .stat::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 28%;
+  bottom: 28%;
+  width: 1px;
+  background: rgba(214, 188, 134, .3);
+}
+.stat strong {
+  display: block;
+  color: var(--hero-gold);
+  font-size: clamp(28px, 4.4vw, 46px);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -.04em;
+}
+.stat strong small {
+  margin-left: .1em;
+  font-size: .54em;
+  font-weight: 700;
+  letter-spacing: -.02em;
+}
+.stat span {
+  display: block;
+  margin-top: 8px;
+  color: var(--on-navy-quiet);
+  font-size: clamp(11.5px, 1.3vw, 14.5px);
+  font-weight: 500;
+  line-height: 1.35;
+  letter-spacing: -.01em;
+}
+
+/* ---------- 목차 ---------- */
+.toc {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: var(--toc-bg);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--line);
+}
+
+.toc-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 0 6px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.toc-inner::-webkit-scrollbar { display: none; }
+
+.toc a {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 7px;
+  border-bottom: 2px solid transparent;
+  color: var(--quiet);
+  font-size: 14.5px;
+  font-weight: 600;
+  letter-spacing: -.01em;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.toc a.on {
+  border-bottom-color: var(--gold);
+  color: var(--ink);
+  font-weight: 700;
+}
+
+@media (min-width: 720px) {
+  .toc a { padding: 0 20px; font-size: 15px; }
+}
+
+/* ---------- 절 공통 ---------- */
+.section {
+  padding-top: 64px;
+  scroll-margin-top: 48px;
+}
+
+.sec-head { margin-bottom: 24px; }
+
+.chapter {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 0 0 12px;
+}
+.chapter-no {
+  flex: 0 0 auto;
+  color: var(--gold-ink);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: .22em;
+  font-variant-numeric: tabular-nums;
+}
+.chapter-line {
+  flex: 1;
+  height: 1px;
+  background: var(--line);
+}
+
+.display {
+  margin: 0;
+  color: var(--ink);
+  font-size: clamp(28px, 4.4vw, 44px);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -.045em;
+}
+
+.sec-sub {
+  margin: 12px 0 0;
+  color: var(--quiet);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* ---------- 01 진행 분야 ---------- */
+.field-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.field {
+  min-width: 0;
+  padding: 20px 16px 20px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  transition: border-color .16s ease;
+}
+.field h3 {
+  margin: 0;
+  color: var(--ink);
+  font-size: clamp(17px, 2vw, 21px);
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: -.035em;
+}
+.field p {
+  margin: 10px 0 0;
+  color: var(--quiet);
+  font-size: 13.5px;
+  line-height: 1.55;
+  letter-spacing: -.015em;
+}
+
+@media (min-width: 760px) {
+  .field-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+  .field { padding: 24px 20px 24px; }
+}
+@media (hover: hover) {
+  .field:hover { border-color: var(--line-strong); }
+}
+
+/* ---------- 경력 목록 ---------- */
+.cred {
+  list-style: none;
+  margin: 0 0 28px;
+  padding: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  border-top: 1px solid var(--ink);
+}
+.cred li {
+  position: relative;
+  padding: 13px 0 13px 20px;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+  font-size: clamp(15px, 1.6vw, 17px);
+  font-weight: 600;
+  line-height: 1.45;
+  letter-spacing: -.02em;
+}
+.cred li::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: 1.42em;
+  width: 9px;
+  height: 1px;
+  background: var(--gold);
+}
+
+@media (min-width: 760px) {
+  .cred { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 40px; }
+}
+
+/* ---------- 02 방송 스틸 ---------- */
+.tv-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  align-items: start;
+  margin: 0;
+}
+.tv-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+  min-width: 0;
+}
+.tv-card img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: top center;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  background: var(--frame);
+}
+/* TBN 라디오 포스터는 세로가 길어 3:4 틀 안에 원본 전체를 담는다 */
+.tv-card.is-poster img {
+  object-fit: contain;
+  object-position: center;
+}
+.tv-cap {
+  margin: 0;
+  color: var(--ink);
+  font-size: clamp(12.5px, 1.5vw, 15px);
+  font-weight: 700;
+  letter-spacing: -.01em;
+  line-height: 1.4;
+  text-align: center;
+  white-space: nowrap;
+}
+.tv-cap .net { color: var(--gold-ink); }
+
+@media (min-width: 760px) {
+  .tv-grid { gap: 18px; }
+}
+
+/* ---------- 03 공식행사 현장 ---------- */
+.shot-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+.shot {
+  position: relative;
+  margin: 0;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  background: var(--fill);
+}
+.shot img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: 50% 50%;
+}
+.shot.pos-stage img { object-position: 60% 35%; }
+.shot.pos-podium img { object-position: 50% 16%; }
+
+@media (min-width: 760px) {
+  .shot-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+}
+
+/* ---------- 04 주요 행사 이력 ---------- */
+.ev-board {
+  padding: 16px 14px 16px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  box-shadow: var(--shadow);
+}
+.ev-board-head {
+  padding: 0 2px 12px;
+  border-bottom: 1px solid var(--line-strong);
+}
+.ev-board-note {
+  margin: 0;
+  color: var(--quiet);
+  font-size: 12.5px;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: .01em;
+}
+.ev-list {
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 0;
+  columns: 2;
+  column-gap: 14px;
+  column-rule: 1px solid var(--line-soft);
+}
+.ev-list li {
+  position: relative;
+  padding: 3px 0 3px 9px;
+  color: var(--ink);
+  font-size: 11.5px;
+  line-height: 1.45;
+  letter-spacing: -.02em;
+  break-inside: avoid;
+  -webkit-column-break-inside: avoid;
+}
+.ev-list li::before {
+  content: "";
+  position: absolute;
+  left: 1px;
+  top: .68em;
+  width: 2.5px;
+  height: 2.5px;
+  border-radius: 50%;
+  background: var(--gold);
+}
+.ev-list li.ev-more {
+  color: var(--gold-ink);
+  font-weight: 700;
+}
+
+@media (min-width: 900px) {
+  .ev-board { padding: 20px 20px 18px; }
+  .ev-list { columns: 4; column-gap: 24px; margin-top: 14px; }
+  .ev-list li { padding: 3.5px 0 3.5px 11px; font-size: 12.5px; }
+}
+
+/* ---------- 05 강사 · 저자 ---------- */
+.credentials {
+  list-style: none;
+  margin: 0 0 28px;
+  padding: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  border-top: 1px solid var(--ink);
+}
+.credentials li {
+  display: flex;
+  gap: 14px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+  font-size: clamp(15px, 1.6vw, 17px);
+  font-weight: 600;
+  line-height: 1.45;
+  letter-spacing: -.02em;
+}
+.credentials .num {
+  flex: 0 0 auto;
+  padding-top: .2em;
+  color: var(--gold-ink);
+  font-size: .8em;
+  font-weight: 800;
+  letter-spacing: .08em;
+  font-variant-numeric: tabular-nums;
+}
+.credentials li span:last-child { min-width: 0; }
+
+@media (min-width: 760px) {
+  .credentials { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 40px; }
+}
+
+.lec-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+.lec-grid figure { margin: 0; min-width: 0; }
+.lec-grid img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  background: var(--fill);
+}
+@media (min-width: 760px) {
+  .lec-grid { gap: 14px; }
+}
+
+.author {
+  margin-top: 26px;
+  padding: 22px 18px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+}
+.author-top {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+}
+.author-cover {
+  flex: 0 0 auto;
+  margin: 0;
+  width: clamp(108px, 24vw, 210px);
+}
+.author-cover img {
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  box-shadow: var(--shadow);
+}
+.author-text { min-width: 0; }
+.author-text h3 {
+  margin: 0;
+  color: var(--ink);
+  font-size: clamp(19px, 2.4vw, 26px);
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: -.04em;
+}
+.book-sub {
+  margin: 10px 0 0;
+  color: var(--ink);
+  font-size: clamp(14px, 1.5vw, 16px);
+  font-weight: 600;
+  line-height: 1.45;
+  letter-spacing: -.02em;
+}
+.book-meta {
+  margin: 6px 0 0;
+  color: var(--quiet);
+  font-size: 13px;
+  line-height: 1.5;
+}
+.book-line {
+  margin: 12px 0 0;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+  color: var(--quiet);
+  font-size: clamp(13px, 1.4vw, 14.5px);
+  line-height: 1.55;
+  letter-spacing: -.01em;
+}
+
+.booktalk {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 20px;
+}
+.booktalk figure { margin: 0; min-width: 0; }
+.booktalk img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  background: var(--fill);
+}
+.booktalk-cap {
+  margin: 12px 0 0;
+  color: var(--ink);
+  font-size: 13.5px;
+  font-weight: 600;
+  letter-spacing: -.01em;
+  text-align: center;
+}
+@media (min-width: 760px) {
+  .author { padding: 28px 28px; }
+  .author-top { gap: 30px; }
+  .booktalk { gap: 14px; margin-top: 24px; }
+}
+
+/* ---------- 06 진행 영상 ---------- */
+.film-note {
+  margin: -6px 0 16px;
+  color: var(--quiet);
+  font-size: 14.5px;
+  line-height: 1.6;
+}
+.yt-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 18px;
+  background: var(--card);
+  border: 1px solid var(--line-strong);
+  border-radius: 4px;
+  color: var(--ink);
+  text-decoration: none;
+  transition: border-color .16s ease, transform .1s ease;
+}
+.yt-card:active { transform: translateY(1px); }
+.yt-mark {
+  flex: 0 0 auto;
+  width: 40px;
+  height: 29px;
+}
+.yt-text {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.yt-text strong {
+  color: var(--ink);
+  font-size: clamp(16px, 2vw, 19px);
+  font-weight: 800;
+  line-height: 1.35;
+  letter-spacing: -.03em;
+}
+.yt-text span {
+  color: var(--quiet);
+  font-size: 13.5px;
+  line-height: 1.45;
+}
+.yt-go {
+  flex: 0 0 auto;
+  width: 22px;
+  height: 22px;
+  color: var(--gold-ink);
+}
+@media (hover: hover) {
+  .yt-card:hover { border-color: var(--ink); }
+}
+@media (min-width: 760px) {
+  .yt-card { padding: 24px 26px; gap: 20px; }
+}
+
+/* ---------- 07 섭외 문의 ---------- */
+.contact-card {
+  padding: 30px 20px 28px;
+  background: var(--navy);
+  border-radius: 4px;
+  color: var(--on-navy);
+  text-align: center;
+}
+.contact-label {
+  margin: 0;
+  color: var(--hero-gold);
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: .16em;
+}
+.contact-tel {
+  margin: 12px 0 0;
+  color: var(--on-navy);
+  font-size: clamp(32px, 5.6vw, 56px);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -.03em;
+  font-variant-numeric: tabular-nums;
+}
+.contact-note {
+  margin: 16px 0 0;
+  color: var(--on-navy-quiet);
+  font-size: 14.5px;
+  line-height: 1.62;
+  letter-spacing: -.01em;
+}
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 24px;
+}
+.contact-actions .btn { flex: 1 1 150px; max-width: 240px; }
+
+@media (min-width: 760px) {
+  .contact-card { padding: 46px 40px 44px; }
+}
+
+/* ---------- 엔딩 배너 ---------- */
+.closing { padding-top: 72px; }
+.closing-wrap {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+.closing-banner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  background: var(--banner-bg);
+  border: 1px solid rgba(214, 188, 134, .24);
+  border-radius: 4px;
+  overflow: hidden;
+  color: var(--on-navy);
+}
+.closing-copy { padding: 32px 22px 10px; }
+.closing-quote {
+  margin: 0;
+  color: var(--on-navy);
+  font-size: clamp(24px, 3.6vw, 40px);
+  font-weight: 800;
+  line-height: 1.24;
+  letter-spacing: -.045em;
+}
+.closing-quote em {
+  color: var(--hero-gold);
+  font-style: normal;
+}
+.closing-sub {
+  margin: 14px 0 0;
+  color: var(--on-navy-quiet);
+  font-size: clamp(15px, 1.6vw, 18px);
+  font-weight: 600;
+  letter-spacing: -.02em;
+}
+.closing-btn { margin-top: 24px; }
+.closing-portrait {
+  margin: 0;
+  justify-self: center;
+  align-self: end;
+  width: min(190px, 48%);
+}
+.closing-portrait img {
+  width: 100%;
+  height: auto;
+  transform: scaleX(-1);
+}
+
+@media (min-width: 780px) {
+  .closing { padding-top: 84px; }
+  .closing-banner {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: end;
+  }
+  .closing-copy { align-self: center; padding: 54px 0 54px 48px; }
+  .closing-portrait { width: clamp(200px, 23vw, 250px); margin-right: clamp(24px, 4vw, 56px); }
+}
+
+/* ---------- 푸터 ---------- */
+.site-foot {
+  padding: 28px 20px calc(30px + env(safe-area-inset-bottom));
+  color: var(--quiet);
+  font-size: 13px;
+  line-height: 1.7;
+  letter-spacing: -.01em;
+  text-align: center;
+}
+.site-foot strong {
+  display: block;
+  margin-bottom: 2px;
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* ---------- 토스트 ---------- */
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: calc(26px + env(safe-area-inset-bottom));
+  z-index: 60;
+  max-width: calc(100vw - 40px);
+  padding: 12px 18px;
+  background: var(--key);
+  border-radius: 3px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, .25);
+  color: var(--on-key);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.45;
+  text-align: center;
+  opacity: 0;
+  transform: translate(-50%, 16px);
+  pointer-events: none;
+  transition: opacity .22s ease, transform .22s ease;
+}
+.toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition-duration: .01ms !important; }
+}
+</style>
+</head>
+<body>
+
+<a class="skip" href="#fields">본문 바로가기</a>
+
+<header class="hero" id="top">
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <p class="hero-kicker">스피치 온도 · 공식행사 포트폴리오</p>
+      <h1 class="hero-title">공식행사 <span class="hero-title-dot" aria-hidden="true">·</span><br>아나운서 이세경</h1>
+      <p class="hero-lead">13년&nbsp;방송&nbsp;경력 · 스피치&nbsp;강의&nbsp;경력&nbsp;10년 · 『함께&nbsp;생각하는&nbsp;인간』&nbsp;저자</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="#inquiry">섭외 문의하기</a>
+        <a class="btn btn-outline-light" href="#history">행사 이력 보기</a>
+      </div>
+    </div>
+    <figure class="hero-photo">
+      <img src="photo-songyear.jpg" width="1908" height="1020" alt="2025 파라텍 송년의 밤 무대에서 화이트 정장을 입고 마이크를 들고 진행하는 아나운서 이세경" fetchpriority="high">
+    </figure>
+  </div>
+</header>
+
+<section class="stats" aria-label="핵심 숫자">
+  <div class="stats-inner">
+    <div class="stat"><strong>13<small>년</small></strong><span>방송 경력</span></div>
+    <div class="stat"><strong>10<small>년</small></strong><span>스피치 강의</span></div>
+    <div class="stat"><strong>다수</strong><span>공식행사 · 축제 · 포럼</span></div>
+  </div>
+</section>
+
+<nav class="toc" aria-label="페이지 목차">
+  <div class="toc-inner">
+    <a href="#top" class="on">소개</a>
+    <a href="#fields">분야</a>
+    <a href="#career">경력</a>
+    <a href="#stage">현장</a>
+    <a href="#history">이력</a>
+    <a href="#author">강사</a>
+    <a href="#film">영상</a>
+    <a href="#inquiry">문의</a>
+  </div>
+</nav>
+
+<main>
+
+  <!-- 01 진행 분야 -->
+  <section class="section" id="fields" aria-labelledby="fieldsTitle">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="chapter"><span class="chapter-no">01</span><span class="chapter-line" aria-hidden="true"></span></p>
+        <h2 id="fieldsTitle" class="display">진행 분야</h2>
+      </header>
+      <div class="field-grid">
+        <article class="field">
+          <h3>공식 · 기념식</h3>
+          <p>기념식 · 발대식 · 수여식 · 개관식</p>
+        </article>
+        <article class="field">
+          <h3>포럼 · 컨퍼런스</h3>
+          <p>포럼 · 컨퍼런스 · 세미나 · 토론회</p>
+        </article>
+        <article class="field">
+          <h3>시상식 · 개막식</h3>
+          <p>시상식 · 수료식 · 개막식 · 개국 기념</p>
+        </article>
+        <article class="field">
+          <h3>토크콘서트 · 대담</h3>
+          <p>토크콘서트 · 북토크 · 좌담 · 대담</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 13년 방송 경력 -->
+  <section class="section" id="career" aria-labelledby="careerTitle">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="chapter"><span class="chapter-no">02</span><span class="chapter-line" aria-hidden="true"></span></p>
+        <h2 id="careerTitle" class="display">13년 방송 경력</h2>
+      </header>
+
+      <ul class="cred" aria-label="주요 경력">
+        <li>前 KBS·MBC·TBN·KCN·B-TV 아나운서 및 리포터</li>
+        <li>한국방송진행자연합 소속</li>
+        <li>(사)한국축제이벤트협회 소속 아나운서·MC</li>
+        <li>국제문화예술인협회 전문회원</li>
+      </ul>
+
+      <div class="tv-grid">
+        <figure class="tv-card">
+          <img src="tv-kbs.jpg" width="340" height="425" alt="KBS '우리동네 봄산'에서 새로운 리포터 이세경으로 소개된 모습" loading="lazy">
+          <figcaption class="tv-cap"><span class="net">KBS</span> 리포터</figcaption>
+        </figure>
+        <figure class="tv-card">
+          <img src="tv-mbc.jpg" width="394" height="493" alt="전주 MBC 생방송 VIEW 스튜디오에서 환하게 미소 짓는 이세경" loading="lazy">
+          <figcaption class="tv-cap"><span class="net">MBC</span> 리포터</figcaption>
+        </figure>
+        <figure class="tv-card is-poster">
+          <img src="tv-tbn.jpg" width="672" height="1080" alt="TBN 전북 FM 102.5 '즐거운 라디오' MC 이세경 — 양팔을 들어 인사하는 포스터" loading="lazy">
+          <figcaption class="tv-cap"><span class="net">TBN</span> DJ</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 공식행사 현장 -->
+  <section class="section" id="stage" aria-labelledby="stageTitle">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="chapter"><span class="chapter-no">03</span><span class="chapter-line" aria-hidden="true"></span></p>
+        <h2 id="stageTitle" class="display">공식행사 현장</h2>
+      </header>
+      <div class="shot-grid">
+        <figure class="shot">
+          <img src="photo-booktalk.jpg" width="1200" height="800" alt="'가을에 만나는 완판본 책소리' 무대에서 대본을 읽으며 진행하는 이세경" loading="lazy">
+        </figure>
+        <figure class="shot pos-podium">
+          <img src="photo-mic.jpg" width="1100" height="1650" alt="연단에서 마이크를 잡고 미소 짓는 아나운서 이세경" loading="lazy">
+        </figure>
+        <figure class="shot pos-stage">
+          <img src="photo-festival-stage.jpg" width="700" height="875" alt="야외 '역전페스타' 무대 앞에서 보라색 정장 차림으로 마이크를 들고 환하게 미소 짓는 이세경" loading="lazy">
+        </figure>
+        <figure class="shot">
+          <img src="photo-festival.jpg" width="1180" height="660" alt="야외 전북 스타트업 페스티벌 현장에서 화이트 트위드 차림으로 미소 짓는 이세경" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 주요 행사 이력 -->
+  <section class="section" id="history" aria-labelledby="historyTitle">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="chapter"><span class="chapter-no">04</span><span class="chapter-line" aria-hidden="true"></span></p>
+        <h2 id="historyTitle" class="display">주요 행사 이력</h2>
+      </header>
+      <div class="ev-board">
+        <div class="ev-board-head">
+          <p class="ev-board-note">공식 · 기념식 · 포럼 · 컨퍼런스 · 시상식 · 개막식 · 기관 워크숍</p>
+        </div>
+        <ul class="ev-list">
+          <li>K-저작권 지킴이 발대식 아나운서</li>
+          <li>누리고 개관식 진행 아나운서</li>
+          <li>GBS 광양방송 개국 기념 행사 아나운서</li>
+          <li>제58회 진포예술제 국악공연 아나운서</li>
+          <li>자살예방의 날 기념 토론회 진행 아나운서</li>
+          <li>우아동민의 날 개막식 진행 아나운서</li>
+          <li>동민의 날 시상식 및 공연 진행 아나운서</li>
+          <li>완주군 장애인의 날 아나운서</li>
+          <li>전북리더스아카데미 수료식</li>
+          <li>전북대학교 캡스톤 경진대회 시상식</li>
+          <li>신년문화예술컨퍼런스 진행 아나운서</li>
+          <li>종로구청 선배와의 만남 진행 아나운서</li>
+          <li>대구수성구청 청렴 오락실 MC</li>
+          <li>고양교육지원청 신입사원 워크숍 진행 MC</li>
+          <li>단양군청 워크숍 MC</li>
+          <li>완주군 성과공유회 MC</li>
+          <li>농어촌종합지원센터 성과공유회 아나운서</li>
+          <li>한국도핑방지위원회 도핑방지 프로그램 진행 MC</li>
+          <li>독일 대사관과 함께하는 플로깅 행사 MC</li>
+          <li>'세계 요가의 날' 행사 진행 MC</li>
+          <li>교육지원청 진로체험박람회 선배와의 만남</li>
+          <li>전북대 중앙도서관 강연 진행 MC</li>
+          <li>목포대학교 토크콘서트</li>
+          <li>살림의 여왕 토크콘서트 MC</li>
+          <li>담빛길 문화한마당 공연 진행 아나운서</li>
+          <li>갤럭시 북3 신제품 발표회</li>
+          <li>파라텍 송년의 밤 MC</li>
+          <li>전북 스타트업 창업대전 MC</li>
+          <li>새만금 오토레저캠핑쇼 MC</li>
+          <li>전북 올페스타 MC</li>
+          <li>관방제림 달빛예술축제 MC</li>
+          <li>고창 치유문화축제 MC</li>
+          <li>어울림한마당 축제 MC</li>
+          <li>광주대학교 신입생 오리엔테이션 MC</li>
+          <li>원광대 페스티벌 골든벨 진행 MC</li>
+          <li>원광대 골든벨 진행 MC</li>
+          <li>경국대 워크숍 MC</li>
+          <li>웰니스 워크숍 완주하다 MC</li>
+          <li>HMM 환경 행사 MC</li>
+          <li>HMM 플로깅 행사 MC</li>
+          <li>'정주는 운줍깅' 친환경 퀴즈 MC</li>
+          <li>천비누솝 플로깅 행사 MC</li>
+          <li>위키미키 서정님과 함께하는 플로깅 MC</li>
+          <li>리브랜딩 진행 MC</li>
+          <li class="ev-more">고창장학재단 장학증서 수여식 아나운서 등 다수</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 강사 · 저자 -->
+  <section class="section" id="author" aria-labelledby="authorTitle">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="chapter"><span class="chapter-no">05</span><span class="chapter-line" aria-hidden="true"></span></p>
+        <h2 id="authorTitle" class="display">강사 · 저자</h2>
+      </header>
+
+      <ol class="credentials" aria-label="강사 · 저자 약력">
+        <li><span class="num">01</span><span>스피치 강의 경력 10년</span></li>
+        <li><span class="num">02</span><span>합격스피치커뮤니케이션 대표</span></li>
+        <li><span class="num">03</span><span>멀티캠퍼스 삼성전자 강사</span></li>
+        <li><span class="num">04</span><span>MBC &lt;할매로그&gt; '아나운서 코칭' 편 출연</span></li>
+        <li><span class="num">05</span><span>면접 · 스토리텔링 · 리더의 스피치 · 입찰&nbsp;PT · 소통 · 팀빌딩</span></li>
+        <li><span class="num">06</span><span>『함께 생각하는 인간』 저자</span></li>
+      </ol>
+
+      <div class="lec-grid">
+        <figure>
+          <img src="photo-lecture-nhis.jpg" width="1200" height="900" alt="국민건강보험 인재개발원 대형 강당에서 기업교육을 진행하는 이세경" loading="lazy">
+        </figure>
+        <figure>
+          <img src="photo-lecture-talkmaking.jpg" width="1200" height="900" alt="대형 강의실 'TALK MAKING' 기업교육 현장에서 강의하는 이세경" loading="lazy">
+        </figure>
+        <figure>
+          <img src="photo-lecture-leader.jpg" width="1200" height="900" alt="밝은 강의실에서 'Good Leader 프로페셔널리즘 리더 과정' 기업교육을 진행하는 이세경" loading="lazy">
+        </figure>
+        <figure>
+          <img src="photo-lecture-soil2.jpg" width="1200" height="900" alt="S-OIL Soft Skill leader 과정 '한 호흡 말하기 챌린지' 강의 현장의 이세경" loading="lazy">
+        </figure>
+        <figure>
+          <img src="photo-lecture-danyang.jpg" width="1200" height="900" alt="'2025년 단양군 이장연합회 워크숍'에서 퀴즈 화면을 띄우고 워크숍 강의를 진행하는 이세경" loading="lazy">
+        </figure>
+        <figure>
+          <img src="photo-mc-seminar.jpg" width="1200" height="800" alt="세미나실 단상에서 마이크를 두 손으로 잡고 미소 지으며 강의하는 이세경" loading="lazy">
+        </figure>
+      </div>
+
+      <article class="author" aria-label="저서 소개">
+        <div class="author-top">
+          <figure class="author-cover">
+            <img src="photo-book-cover.jpg" width="600" height="894" alt="저서 『함께 생각하는 인간』 공식 책 표지" loading="lazy">
+          </figure>
+          <div class="author-text">
+            <h3>『함께 생각하는 인간』</h3>
+            <p class="book-sub">AI를 넘어서는 집단지성의 힘</p>
+            <p class="book-meta">브랜드아카이브 · 2026년 1월 16일 출간</p>
+            <p class="book-line">2부 3장 「대화의 온도 — 말 한마디가 흐름을 바꾼다」 집필</p>
+          </div>
+        </div>
+        <div class="booktalk">
+          <figure>
+            <img src="photo-lecture-booktalk.jpg" width="1200" height="900" alt="교보문고 광화문점에서 열린 『함께 생각하는 인간』 저자 강연회에서 책을 들고 미소 짓는 이세경" loading="lazy">
+          </figure>
+          <figure>
+            <img src="photo-lecture-audience.jpg" width="1200" height="900" alt="교보문고 광화문점 출간기념 북토크에서 관객을 바라보며 강연하는 이세경" loading="lazy">
+          </figure>
+        </div>
+        <p class="booktalk-cap">[함께 생각하는 인간] 북토크 현장</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 06 진행 영상 -->
+  <section class="section" id="film" aria-labelledby="filmTitle">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="chapter"><span class="chapter-no">06</span><span class="chapter-line" aria-hidden="true"></span></p>
+        <h2 id="filmTitle" class="display">진행 영상</h2>
+      </header>
+      <p class="film-note">공식행사 진행 영상은 준비되는 대로 이곳에 더할 예정입니다. 지금은 유튜브 채널에서 먼저 만나 보세요.</p>
+      <a class="yt-card" href="https://www.youtube.com/@vocal_heat" target="_blank" rel="noopener">
+        <svg class="yt-mark" viewBox="0 0 28 20" aria-hidden="true" focusable="false"><rect width="28" height="20" rx="5" fill="#FF0000"/><path d="M11.2 5.6v8.8L18.7 10z" fill="#fff"/></svg>
+        <span class="yt-text">
+          <strong>스피치온도의 뭐라말하지?</strong>
+          <span>유튜브 채널 · 진행 영상 보러 가기</span>
+        </span>
+        <svg class="yt-go" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- 07 섭외 문의 -->
+  <section class="section" id="inquiry" aria-labelledby="inquiryTitle">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="chapter"><span class="chapter-no">07</span><span class="chapter-line" aria-hidden="true"></span></p>
+        <h2 id="inquiryTitle" class="display">섭외 문의</h2>
+      </header>
+      <div class="contact-card">
+        <p class="contact-label">전화 · 문자 섭외 문의</p>
+        <p class="contact-tel">010-3656-1987</p>
+        <p class="contact-note">행사 일시와 장소, 행사 성격을 알려 주시면<br>무대에 맞는 진행을 안내해 드립니다.</p>
+        <div class="contact-actions">
+          <a class="btn btn-gold" href="tel:01036561987">전화 문의</a>
+          <button type="button" class="btn btn-outline-light" id="smsBtn">문자 보내기</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 엔딩 배너 -->
+  <section class="closing" aria-labelledby="closingQuote">
+    <div class="closing-wrap">
+    <div class="closing-banner">
+      <div class="closing-copy">
+        <h2 class="closing-quote" id="closingQuote"><em>격식과 신뢰</em>로<br>완성하는 공식 무대</h2>
+        <p class="closing-sub">아나운서 이세경과 함께하세요!</p>
+        <a class="btn btn-gold closing-btn" href="#inquiry">섭외 문의하기</a>
+      </div>
+      <figure class="closing-portrait">
+        <img src="profile-black-banner.webp" width="480" height="806" alt="블랙 원피스를 입고 단아하게 미소 짓는 아나운서 이세경" loading="lazy">
+      </figure>
+    </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <strong>스피치 온도 · 아나운서 이세경</strong>
+  공식행사 · 기념식 · 포럼 · 컨퍼런스 · 시상식 · 축제 진행
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ---------- 목차 현재 위치 표시 ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.toc a'));
+  var navMap = {};
+  navLinks.forEach(function (a) {
+    var id = (a.getAttribute('href') || '').replace('#', '');
+    if (id) navMap[id] = a;
+  });
+  if ('IntersectionObserver' in window) {
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        navLinks.forEach(function (a) {
+          a.classList.remove('on');
+          a.removeAttribute('aria-current');
+        });
+        var link = navMap[en.target.id];
+        if (link) {
+          link.classList.add('on');
+          link.setAttribute('aria-current', 'location');
+        }
+      });
+    }, { rootMargin: '-42% 0px -52% 0px', threshold: 0 });
+    Object.keys(navMap).forEach(function (id) {
+      var el = document.getElementById(id);
+      if (el) observer.observe(el);
+    });
+  }
+
+  /* 이 화면에는 navigator.clipboard가 없거나 막혀 있어요(Android WebView·iPhone).
+     그래서 예전 방식(임시 입력칸 + execCommand)으로 복사를 시도하고,
+     그것도 안 되면 안내 문구를 띄워요. */
+  function copyText(text) {
+    var ta = null;
+    try {
+      ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.top = '-1000px';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      ta.setSelectionRange(0, text.length);
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e1) { ok = false; }
+      document.body.removeChild(ta);
+      return Promise.resolve(ok);
+    } catch (e2) {
+      if (ta && ta.parentNode) {
+        try { ta.parentNode.removeChild(ta); } catch (e3) { /* ignore */ }
+      }
+      return Promise.resolve(false);
+    }
+  }
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+
+  function toast(message) {
+    if (!toastEl) return;
+    toastEl.textContent = message;
+    toastEl.classList.add('show');
+    window.clearTimeout(toastTimer);
+    toastTimer = window.setTimeout(function () {
+      toastEl.classList.remove('show');
+    }, 2600);
+  }
+
+  /* 앱 화면에서는 sms: 링크가 열리지 않아서, 문자 보내기는 번호를 복사해
+     문자 앱에 붙여넣을 수 있게 안내해요. */
+  var smsBtn = document.getElementById('smsBtn');
+  if (smsBtn) {
+    smsBtn.addEventListener('click', function () {
+      copyText('010-3656-1987').then(function (ok) {
+        if (ok) {
+          toast('번호를 복사했어요. 문자 앱에 붙여넣어 보내 주세요.');
+        } else {
+          toast('문자 문의 번호는 010-3656-1987 입니다.');
+        }
+      });
+    });
+  }
+
+})();
+</script>
+</body>
+</html>
